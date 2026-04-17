@@ -1,0 +1,1 @@
+# most-powerful-Quranic-verse-for-protection-from-jinn-and-magic
